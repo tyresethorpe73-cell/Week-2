@@ -82,3 +82,4 @@ invalid_data = {
 
 validate_reading(valid_data)
 validate_reading(invalid_data)
+# Final version 
